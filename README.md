@@ -4,6 +4,8 @@ I'm Gretta Halollari.
 ## About Me
 - 😊 she/her
 - 🎓 BS in Computer Science and Applied Mathematics and Statistics at SBU '24
+- MS at CUNY Graduate Center '28
+- SWE at JPMC
 
 ## Graphs
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ingrettable&langs_count=8&hide=html&layout=compact)
